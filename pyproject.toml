@@ -16,7 +16,7 @@ classifiers = [
     "Topic :: Scientific/Engineering :: Bio-Informatics",
 ]
 dependencies = [
-    "bigraph-schema>=1.8.1,<1.8.4",  # <1.8.4: upstream removed the `matching` submodule holes.py needs
+    "bigraph-schema>=1.8.1",  # cap lifted: the pure-engine refactor (#4) removed holes.py, the only user of the `matching` submodule
     "process-bigraph>=1.8.5",
     "numpy>=1.24",
     "pyyaml>=6.0",
